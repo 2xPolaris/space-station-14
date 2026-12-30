@@ -1,4 +1,4 @@
-type: job
+- type: job
   id: CombativeEngineer
   name: job-name-CombativeEngineer
   description: job-description-CombativeEngineer
@@ -15,8 +15,7 @@ type: job
     role: JobAtmosphericTechnician
     time: 1h
   startingGear: CombativeEngineerGear
-  icon:
-    sprite: /Textures/Interface/Misc/job_icons.rsi
+  icon: "JobIconCombativeEngineer"
   supervisors: job-supervisors-hos
   guides: [ Security, Engineering ]
   access:
@@ -31,13 +30,13 @@ type: job
     implants: [ MindShieldImplant ]
 
 - type: startingGear
-    id: CombativeEngineerGear
-    equipment:
-      eyes: ClothingEyesGlassesSecurity
-      id: CombativeEngineerPDA
-      ears: ClothingHeadsetSecurity
-      belt: ClothingBeltUtilityEngineering
-      pocket1: WeaponPistolMk58
+  id: CombativeEngineerGear
+  equipment:
+    eyes: ClothingEyesGlassesSecurity
+    id: CombativeEngineerPDA
+    ears: ClothingHeadsetSecurity
+    belt: ClothingBeltUtilityEngineering
+    pocket1: WeaponPistolMk58
   storage:
       back:
       - Flash
@@ -45,13 +44,13 @@ type: job
       - RCD
 
 - type: chameleonOutfit
-    id: CombativeEngineerChameleonOutfit
-    job: combative_engineer
-    hasMindShield: true
-    equipment:
-        head: ClothingHeadHatBeretSecurity
-        mask: ClothingMaskGasSecurity
-        neck: Dinkystar
-        gloves: ClothingHandsGlovesColorBlack
-        torso: ClothingTorsoJumpsuitSecurity
-        shoes: ClothingShoesBootsJack
+  id: CombativeEngineerChameleonOutfit
+  job: combative_engineer
+  hasMindShield: true
+  equipment:
+    head: ClothingHeadHatBeretSecurity
+    mask: ClothingMaskGasSecurity
+    neck: Dinkystar
+    gloves: ClothingHandsGlovesColorBlack
+    torso: ClothingTorsoJumpsuitSecurity
+    shoes: ClothingShoesBootsJack
