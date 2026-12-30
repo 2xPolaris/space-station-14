@@ -73,6 +73,7 @@
   - type: StealTarget
     stealGroup:
     - CaptainIDCard
+    - IDCard
 
 - type: entity
   parent: IDCardStandard
@@ -1478,6 +1479,5 @@
   - sprite: *icon-rsi
     offset: *icon-offset
     state: CombativeEngineer
-- type: PresetIdCard
-  job: CombativeEngineer
-
+  - type: PresetIdCard
+    job: CombativeEngineer
